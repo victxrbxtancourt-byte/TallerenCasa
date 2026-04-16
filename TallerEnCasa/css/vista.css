@@ -1,0 +1,125 @@
+body {
+    display: flex;
+    justify-content: center; 
+    gap: 30px;               
+    padding: 20px;
+}
+/*FLOAT*/
+.carta {
+    overflow: hidden;
+    width: 260px;
+    background-color: antiquewhite;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    border-radius: 15px; 
+    padding-bottom: 20px; 
+}
+
+.imagen {
+    width: 100%;
+    float: left;
+}
+
+.foto {
+    display: block;
+    margin: 20px auto; 
+    height: 180px;
+    width: 180px; 
+    border-radius: 20%; 
+    object-fit: cover;
+}
+
+.titulo {
+    float: left;
+    width: 100%;
+    margin: 10px 0; 
+    text-align: center;
+    color:darkslategray; 
+} 
+
+.desc {
+    float: left;
+    width: 100%;
+    text-align: center;
+    padding: 0 10px; 
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.precio {
+    float: left;
+    width: 100%; 
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    float: left;
+    width: 80%;      
+    margin: 0 10%;  
+    height: 45px;
+    border-radius: 25px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+/*FLEX*/
+.flex-carta {
+    display: flex;
+    flex-direction: column;  
+    width: 260px;
+    background-color: antiquewhite;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    border-radius: 15px;
+    padding-bottom: 20px;
+}
+
+.flex-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.flex-titulo {
+    margin: 10px 0;
+    text-align: center;
+    color: darkslategray;
+}
+
+.flex-desc {
+    text-align: center;
+    padding: 0 10px;
+    margin: 0 0 15px 0;
+}
+
+.flex-contenedorP {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-top: auto; 
+    width: 100%;
+}
+
+.flex-precio {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+
+.flex-btn {
+    width: 80%;
+    height: 45px;
+    border-radius: 25px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
